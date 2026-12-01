@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أكاديمية زاهر للرياضيات 🚀</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2e;--panel2:#10243b;--text:#eef6ff;--muted:#9fb3c8;--a:#6ee7ff;--b:#8b5cf6;--c:#22c55e;--danger:#fb7185;--gold:#facc15}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at 80% 0,#243c77 0,#0b1830 30%,#050b14 75%);color:var(--text);min-height:100vh}
+button,input,select{font:inherit}button{cursor:pointer;border:0}
+.hidden{display:none!important}.login{min-height:100vh;display:grid;place-items:center;padding:20px;position:relative;overflow:hidden}
+.stars{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:55px 55px;opacity:.18;animation:drift 20s linear infinite}
+@keyframes drift{to{background-position:220px 220px}}.loginCard{width:min(540px,100%);padding:34px;border:1px solid #ffffff20;border-radius:30px;background:#091525dd;backdrop-filter:blur(20px);box-shadow:0 30px 90px #0008;text-align:center;position:relative}
+.logo{width:88px;height:88px;margin:auto;border-radius:26px;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),var(--b));font-size:46px;box-shadow:0 0 45px #6ee7ff55}
+h1{font-size:34px;margin:18px 0 8px}.sub{color:var(--muted);line-height:1.8}.field{margin-top:14px;text-align:right}.field label{display:block;color:#b9cbe0;margin-bottom:7px}.field input,.field select{width:100%;padding:15px;border-radius:15px;border:1px solid #ffffff18;background:#07111f;color:#fff;outline:none}.loginBtn{width:100%;margin-top:20px;padding:16px;border-radius:16px;color:#03111d;background:linear-gradient(90deg,var(--a),#c4b5fd);font-weight:900;box-shadow:0 10px 30px #6ee7ff22}.hint{font-size:12px;color:#7890a8;margin-top:14px}
+.app{min-height:100vh;display:flex}.side{width:270px;background:#07111eee;border-left:1px solid #ffffff12;padding:18px;position:fixed;right:0;top:0;bottom:0;z-index:10;overflow:auto}.brand{display:flex;align-items:center;gap:10px;padding:8px 5px 18px;border-bottom:1px solid #ffffff12}.brand .mini{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--a),var(--b));font-size:24px}.brand b{font-size:16px}.nav{margin-top:16px;display:grid;gap:8px}.nav button{padding:13px 14px;border-radius:14px;background:transparent;color:#b8c8d9;text-align:right}.nav button:hover,.nav button.active{background:linear-gradient(90deg,#ffffff10,#6ee7ff12);color:#fff}.main{margin-right:270px;width:calc(100% - 270px);padding:24px;max-width:1700px}.top{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:20px}.pill{border:1px solid #ffffff15;background:#ffffff08;padding:10px 14px;border-radius:999px;color:#c9d8e8}.hero{padding:30px;border-radius:28px;background:linear-gradient(135deg,#122b4a,#1a1640 60%,#0b1828);border:1px solid #ffffff15;box-shadow:0 25px 80px #0005;position:relative;overflow:hidden}.hero:after{content:"🚀";position:absolute;font-size:140px;left:5%;top:10px;opacity:.12;transform:rotate(-12deg)}.hero h2{font-size:34px;margin:0 0 8px}.hero p{color:#b8cbe0;max-width:800px;line-height:1.9}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.primary,.secondary{padding:12px 16px;border-radius:13px}.primary{background:linear-gradient(90deg,var(--a),#c4b5fd);color:#04111d;font-weight:900}.secondary{background:#ffffff0d;color:#fff;border:1px solid #ffffff15}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}.stat,.card{background:linear-gradient(180deg,#102238,#0b1829);border:1px solid #ffffff12;border-radius:20px;padding:18px}.stat b{font-size:28px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card h3{margin:0 0 8px}.icon{font-size:34px}.card p{color:#a9bdd2;line-height:1.7}.section{display:none}.section.active{display:block}.lesson{cursor:pointer;transition:.2s}.lesson:hover{transform:translateY(-3px);border-color:#6ee7ff55}.tag{display:inline-block;padding:5px 9px;border-radius:999px;background:#6ee7ff14;color:#9fefff;font-size:11px;margin-top:8px}.progress{height:8px;background:#ffffff10;border-radius:20px;overflow:hidden;margin-top:10px}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--b));width:60%}.chat{height:460px;display:flex;flex-direction:column}.messages{flex:1;overflow:auto;padding:12px;background:#07111f;border-radius:16px;border:1px solid #ffffff12}.msg{padding:11px 13px;border-radius:14px;margin:8px 0;max-width:85%;line-height:1.7}.user{background:#263b58;margin-right:auto}.ai{background:#172b3d;margin-left:auto}.chatbar{display:flex;gap:8px;margin-top:10px}.chatbar input{flex:1;padding:13px;border-radius:14px;border:1px solid #ffffff15;background:#07111f;color:#fff}.quizQ{font-size:20px;line-height:1.8}.opts{display:grid;gap:9px;margin-top:14px}.opts button{padding:13px;border-radius:13px;background:#ffffff09;color:#fff;text-align:right;border:1px solid #ffffff12}.opts button:hover{background:#6ee7ff15}.modal{position:fixed;inset:0;background:#0009;display:none;place-items:center;z-index:30;padding:20px}.modal.show{display:grid}.modalBox{width:min(850px,100%);max-height:90vh;overflow:auto;background:#0b192a;border:1px solid #ffffff18;border-radius:24px;padding:25px}.close{float:left;background:#ffffff10;color:#fff;border-radius:10px;padding:8px 12px}.camera{width:100%;background:#03070d;border-radius:18px;min-height:260px;object-fit:cover}.serviceSearch{width:100%;padding:14px;border-radius:14px;border:1px solid #ffffff15;background:#07111f;color:#fff;margin-bottom:14px}.serviceGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.service{padding:14px;border-radius:15px;background:#ffffff07;border:1px solid #ffffff10}.service b{display:block;margin-bottom:6px}.service small{color:#8fa6bd;line-height:1.5}.toast{position:fixed;bottom:20px;left:20px;background:#101f32;border:1px solid #ffffff18;padding:13px 16px;border-radius:14px;display:none;z-index:50}.toast.show{display:block}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.serviceGrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.side{position:fixed;right:0;left:0;bottom:auto;width:auto;height:auto;padding:8px}.brand{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:10px}.main{margin-right:0;margin-top:74px;width:100%;padding:12px}.hero h2{font-size:26px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.serviceGrid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div id="login" class="login">
+<div class="stars"></div><div class="loginCard">
+<div class="logo">🚀</div><h1>أكاديمية زاهر للرياضيات</h1><div class="sub">منصة الصف التاسع — تجربة تعليمية تنطلق بك إلى الفضاء 🌌</div>
+<div class="field"><label>نوع الحساب</label><select id="role"><option value="student">طالب</option><option value="admin">مدير الأكاديمية</option></select></div>
+<div class="field"><label>اسم المستخدم</label><input id="username" placeholder="اكتب اسمك"></div>
+<div class="field"><label>كلمة المرور</label><input id="password" type="password" placeholder="كلمة المرور"></div>
+<button class="loginBtn" onclick="login()">🚀 دخول فوري إلى الأكاديمية</button>
+<div class="hint">المدير: Zaherzzxx &nbsp; | &nbsp; الطلاب: Math9@2026</div>
+</div></div>
+
+<div id="app" class="app hidden">
+<aside class="side"><div class="brand"><div class="mini">∑</div><b>أكاديمية زاهر<br>للرياضيات</b></div>
+<div class="nav">
+<button class="active" data-go="home">🏠 الرئيسية</button><button data-go="lessons">📚 شرح الدروس</button><button data-go="quiz">🧠 الاختبارات</button><button data-go="games">🎮 الألعاب</button><button data-go="laws">📐 القوانين والمفردات</button><button data-go="ai">🤖 مساعد الذكاء</button><button data-go="live">📡 البث المباشر</button><button data-go="progress">🏆 التقدم والإنجازات</button><button data-go="services">🌌 1000+ خدمة</button><button onclick="logout()">🚪 خروج</button>
+</div></aside>
+<main class="main">
+<div class="top"><div class="pill" id="hello">مرحبًا 👋</div><div class="pill">🟢 النظام جاهز</div></div>
+
+<section id="home" class="section active">
+<div class="hero"><h2>ارفع مستواك... وانطلق إلى الفضاء 🚀</h2><p>منصة رياضيات للصف التاسع تجمع الشرح، التدريب، الاختبارات، الألعاب، القوانين، الذكاء الاصطناعي، التقدم والبث في مكان واحد.</p>
+<div class="actions"><button class="primary" onclick="go('lessons')">ابدأ التعلم الآن</button><button class="secondary" onclick="go('ai')">اسأل المساعد 🤖</button><button class="secondary" onclick="go('quiz')">اختبار سريع ⚡</button></div></div>
+<div class="stats"><div class="stat">🔥<br><b id="points">0</b><div class="muted">نقاطك</div></div><div class="stat">📚<br><b id="done">0</b><div class="muted">دروس مكتملة</div></div><div class="stat">🏅<br><b id="badges">0</b><div class="muted">إنجازات</div></div><div class="stat">🌌<br><b>1000+</b><div class="muted">خدمة داخلية</div></div></div>
+<div class="grid"><div class="card"><div class="icon">🎯</div><h3>تحدي اليوم</h3><p>حل مسألة اليوم واحصل على نقاط إضافية.</p><button class="primary" onclick="daily()">ابدأ التحدي</button></div><div class="card"><div class="icon">⚡</div><h3>دخول سريع</h3><p>انتقل مباشرة إلى الاختبار أو شرح الدرس.</p><button class="secondary" onclick="go('quiz')">اختبر نفسك</button></div><div class="card"><div class="icon">🛰️</div><h3>مركز الرحلة</h3><p>كلما تعلمت أكثر ارتفع مستوى رحلتك التعليمية.</p><div class="progress"><span id="levelbar"></span></div></div></div>
+</section>
+
+<section id="lessons" class="section"><h2>📚 شرح الدروس</h2><div class="grid" id="lessonGrid"></div></section>
+
+<section id="quiz" class="section"><h2>🧠 الاختبار الذكي</h2><div class="card"><div id="quizArea"></div></div></section>
+
+<section id="games" class="section"><h2>🎮 مختبر الألعاب</h2><div class="grid">
+<div class="card"><div class="icon">⚡</div><h3>سباق الحساب</h3><p>أجب بسرعة عن العمليات.</p><button class="primary" onclick="gameMath()">ابدأ</button></div>
+<div class="card"><div class="icon">🔢</div><h3>خمن العدد</h3><p>اكتشف العدد السري من 1 إلى 100.</p><button class="secondary" onclick="guessGame()">ابدأ</button></div>
+<div class="card"><div class="icon">✅</div><h3>صح أم خطأ</h3><p>اختبر فهمك للمفاهيم الرياضية.</p><button class="secondary" onclick="trueFalse()">ابدأ</button></div>
+</div></section>
+
+<section id="laws" class="section"><h2>📐 القوانين والمفردات</h2><div class="grid" id="lawGrid"></div></section>
+
+<section id="ai" class="section"><h2>🤖 مساعد الرياضيات الفوري</h2><div class="card chat"><div id="messages" class="messages"><div class="msg ai">أهلًا! أنا مساعد أكاديمية زاهر. اكتب مسألة مثل: 2x + 6 = 14 أو اسألني عن قانون، وسأحاول مساعدتك فورًا. 🚀</div></div><div class="chatbar"><input id="aiInput" placeholder="اكتب سؤالك الرياضي..."><button class="primary" onclick="askAI()">إرسال</button></div></div></section>
+
+<section id="live" class="section"><h2>📡 غرفة البث</h2><div class="card"><p>هذه الغرفة تجهز أدوات الكاميرا والميكروفون ومشاركة الشاشة. البث متعدد الأشخاص يحتاج خادمًا/خدمة WebRTC عند النشر على الإنترنت.</p><video id="video" class="camera" autoplay muted playsinline></video><div class="actions"><button class="primary" onclick="camera()">📷 تشغيل الكاميرا والميكروفون</button><button class="secondary" onclick="screenShare()">🖥️ مشاركة الشاشة</button><button class="secondary" onclick="stopMedia()">⏹️ إيقاف</button></div></div></section>
+
+<section id="progress" class="section"><h2>🏆 التقدم والإنجازات</h2><div class="grid"><div class="card"><h3>مستواك</h3><div id="rank" style="font-size:32px">مستكشف رياضيات 🚀</div><p id="rankText">ابدأ بجمع النقاط للارتقاء.</p></div><div class="card"><h3>إنجازاتك</h3><p id="achText">لم تحصل على إنجاز بعد.</p></div></div></section>
+
+<section id="services" class="section"><h2>🌌 مركز 1000+ خدمة</h2><p class="muted">خدمات تعليمية ومهام سريعة مولدة داخل المنصة.</p><input class="serviceSearch" id="serviceSearch" placeholder="ابحث داخل الخدمات..." oninput="filterServices()"><div class="serviceGrid" id="serviceGrid"></div></section>
+</main></div>
+<div id="modal" class="modal"><div class="modalBox"><button class="close" onclick="closeModal()">✕</button><div id="modalContent"></div></div></div><div id="toast" class="toast"></div>
+
+<script>
+const lessons=[
+["المعادلات الخطية","حل المعادلة يعني إيجاد قيمة المتغير التي تجعل الطرفين متساويين. حافظ على التوازن بإجراء العملية نفسها على الطرفين.","مثال: 2x+6=14 → نطرح 6 → 2x=8 → نقسم على 2 → x=4."],
+["النسبة والتناسب","التناسب يربط بين كميتين تتغيران بالمعدل نفسه. استخدم الضرب التبادلي عند وجود كسرين متساويين.","مثال: x/4=3/2 → 2x=12 → x=6."],
+["الأسس","الأس يعني تكرار ضرب العدد في نفسه. عند ضرب قوى لها الأساس نفسه نجمع الأسس.","مثال: 2³×2²=2⁵=32."],
+["الجذور التربيعية","الجذر التربيعي لعدد هو العدد الذي إذا ضرب في نفسه أعطى العدد الأصلي.","√49=7 لأن 7×7=49."],
+["المعادلات التربيعية","المعادلة التربيعية تحتوي على حد من الدرجة الثانية. يمكن حل بعض الحالات بالتحليل إلى عوامل.","مثال: x²-5x+6=0 → (x-2)(x-3)=0 → x=2 أو 3."],
+["الدوال","الدالة تربط كل قيمة إدخال بقيمة إخراج واحدة. يمكن تمثيلها بجدول أو رسم أو قاعدة.","مثال: f(x)=2x+1، إذن f(3)=7."],
+["الهندسة والمساحات","المساحة تقيس مقدار السطح داخل الشكل. لكل شكل قانون مناسب.","مستطيل: المساحة=الطول×العرض."],
+["الإحصاء","المتوسط الحسابي يساوي مجموع القيم مقسومًا على عددها. الوسيط هو القيمة الوسطى بعد الترتيب.","مثال: 2,4,6 → المتوسط=4."]
+];
+const laws=[
+["📐","فيثاغورس","a²+b²=c² في المثلث القائم."],["🔺","مساحة المثلث","المساحة = ½ × القاعدة × الارتفاع."],["▭","مساحة المستطيل","الطول × العرض."],["⭕","محيط الدائرة","2πr."],["📊","المتوسط","مجموع القيم ÷ عدد القيم."],["⚡","قوانين الأسس","aᵐ×aⁿ=aᵐ⁺ⁿ."]
+];
+let state=JSON.parse(localStorage.getItem("zaherMath")||'{"points":0,"done":0,"badges":0}');
+function save(){localStorage.setItem("zaherMath",JSON.stringify(state));update();}
+function update(){document.getElementById("points").textContent=state.points;document.getElementById("done").textContent=state.done;document.getElementById("badges").textContent=state.badges;document.getElementById("levelbar").style.width=Math.min(100,20+state.points/5)+"%";document.getElementById("rankText").textContent=state.points<100?"اجمع 100 نقطة لتصبح رائد رياضيات.":state.points<300?"أنت تتقدم بسرعة!":"مستوى متقدم جدًا!";document.getElementById("achText").textContent=state.badges?`حصلت على ${state.badges} إنجازات رائعة 🏆`:"أنهِ الدروس والاختبارات لفتح الإنجازات."}
+function login(){let role=document.getElementById("role").value,p=document.getElementById("password").value,n=document.getElementById("username").value.trim()||"زائر";if((role==="admin"&&p==="Zaherzzxx")||(role==="student"&&p==="Math9@2026")){document.getElementById("login").classList.add("hidden");document.getElementById("app").classList.remove("hidden");document.getElementById("hello").textContent=(role==="admin"?"👑 المدير: ":"👨‍🎓 الطالب: ")+n;toast("تم الدخول فورًا 🚀");update();}else toast("كلمة المرور غير صحيحة");}
+function logout(){location.reload()}
+function go(id){document.querySelectorAll(".section").forEach(x=>x.classList.remove("active"));document.getElementById(id).classList.add("active");document.querySelectorAll(".nav button[data-go]").forEach(x=>x.classList.toggle("active",x.dataset.go===id));window.scrollTo(0,0)}
+document.querySelectorAll(".nav button[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+function toast(t){let x=document.getElementById("toast");x.textContent=t;x.classList.add("show");setTimeout(()=>x.classList.remove("show"),2200)}
+function renderLessons(){document.getElementById("lessonGrid").innerHTML=lessons.map((l,i)=>`<div class="card lesson" onclick="openLesson(${i})"><div class="icon">📘</div><h3>${l[0]}</h3><p>${l[1]}</p><span class="tag">شرح + مثال + تدريب</span></div>`).join("")}
+function openLesson(i){let l=lessons[i];document.getElementById("modalContent").innerHTML=`<h2>📘 ${l[0]}</h2><p style="line-height:2;color:#c7d7e8">${l[1]}</p><div class="card"><b>مثال محلول:</b><p style="line-height:2">${l[2]}</p></div><button class="primary" onclick="finishLesson()">أنهيت الدرس +10 نقاط</button>`;document.getElementById("modal").classList.add("show")}
+function finishLesson(){state.done++;state.points+=10;if(state.done%3===0)state.badges++;save();closeModal();toast("أحسنت! أضيفت 10 نقاط 🏆")}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+function renderLaws(){document.getElementById("lawGrid").innerHTML=laws.map(x=>`<div class="card"><div class="icon">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join("")}
+const questions=[["حل: 2x+6=14",["x=2","x=4","x=6","x=8"],1],["√81 يساوي:",["7","8","9","10"],2],["مساحة مستطيل طوله 8 وعرضه 3:",["11","24","30","48"],1],["2³ × 2² =",["16","24","32","64"],2],["المتوسط للقيم 2,4,6 هو:",["3","4","5","6"],1]];
+let qi=0;
+function startQuiz(){qi=0;showQ()}
+function showQ(){let q=questions[qi];document.getElementById("quizArea").innerHTML=`<div class="quizQ"><b>السؤال ${qi+1} من ${questions.length}</b><br>${q[0]}</div><div class="opts">${q[1].map((o,i)=>`<button onclick="answer(${i})">${o}</button>`).join("")}</div>`}
+function answer(i){let q=questions[qi];if(i===q[2]){state.points+=10;toast("إجابة صحيحة +10 ⭐")}else toast("حاول مرة أخرى");qi++;if(qi>=questions.length){state.badges++;save();document.getElementById("quizArea").innerHTML=`<h2>انتهى الاختبار 🎉</h2><p>ممتاز! تم تسجيل تقدمك.</p><button class="primary" onclick="startQuiz()">اختبار جديد</button>`}else{save();showQ()}}
+function daily(){let a=prompt("تحدي اليوم: إذا كان 3x+2=17، فما قيمة x؟");if(a!==null){if(a.trim()==="5"){state.points+=25;state.badges++;save();toast("صحيح! +25 نقطة 🚀")}else toast("الإجابة الصحيحة هي 5")}}
+function gameMath(){let a=Math.floor(Math.random()*9)+2,b=Math.floor(Math.random()*9)+2,ans=prompt(`سباق الحساب: ${a} × ${b} = ؟`);if(ans==a*b){state.points+=15;save();toast("فوز! +15")}else toast(`الإجابة: ${a*b}`)}
+function guessGame(){let n=Math.floor(Math.random()*100)+1;for(let i=0;i<5;i++){let g=Number(prompt("خمن العدد من 1 إلى 100. المحاولة "+(i+1)));if(g===n){state.points+=20;save();toast("وجدته! +20");return}if(g<n)alert("أكبر ⬆️");else alert("أصغر ⬇️")}toast("انتهت المحاولات")}
+function trueFalse(){let q=Math.random()>.5;let ans=confirm(q?"هل 7×8=56؟":"هل √64=9؟");let correct=q?ans:!ans;if(correct){state.points+=10;save();toast("صحيح +10")}else toast("إجابة غير صحيحة")}
+function askAI(){let inp=document.getElementById("aiInput"),v=inp.value.trim();if(!v)return;let box=document.getElementById("messages");box.innerHTML+=`<div class="msg user">${escapeHtml(v)}</div>`;let r=solve(v);setTimeout(()=>{box.innerHTML+=`<div class="msg ai">${r}</div>`;box.scrollTop=box.scrollHeight},120);inp.value=""}
+function solve(v){let s=v.replace(/×/g,"*").replace(/÷/g,"/").replace(/−/g,"-");let m=s.match(/(-?\\d+(?:\\.\\d+)?)\\s*([+\\-*\\/])\\s*(-?\\d+(?:\\.\\d+)?)/);if(m){let a=+m[1],op=m[2],b=+m[3],z=op==="+"?a+b:op==="-"?a-b:op==="*" ? a*b:a/b;return `الحل السريع: ${a} ${op} ${b} = <b>${z}</b> ✅<br>إذا كانت المسألة أطول، أرسلها خطوة بخطوة.`}let eq=v.match(/(-?\\d*\\.?\\d*)\\s*x\\s*([+\\-])\\s*(-?\\d+)\\s*=\\s*(-?\\d+)/i);if(eq){let A=parseFloat(eq[1]||"1"),op=eq[2],B=parseFloat(eq[3]),C=parseFloat(eq[4]);let x=op==="+"?(C-B)/A:(C+B)/A;return `نحل: ${A}x ${op} ${B} = ${C}<br>إذن <b>x = ${x}</b> 🎯`}if(/فيث|pythag/i.test(v))return "قانون فيثاغورس: <b>a² + b² = c²</b>، حيث c هو الوتر في المثلث القائم.";if(/مساح.*مثلث/.test(v))return "مساحة المثلث = <b>½ × القاعدة × الارتفاع</b>.";if(/متوسط/.test(v))return "المتوسط الحسابي = <b>مجموع القيم ÷ عدد القيم</b>.";return "أقدر أساعدك في المعادلات، الأسس، الجذور، النسب، الهندسة والإحصاء. اكتب المسألة بالأرقام وسأبدأ الحل فورًا 🤖";}
+function escapeHtml(s){return s.replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
+let services=[];const cats=["شرح","تدريب","اختبارات","أسئلة","ألعاب","قوانين","مفردات","مراجعة","تحديات","تقدم","خطط دراسة","حل مسائل","هندسة","جبر","إحصاء","أسس وجذور","نسب","دوال","ذكاء اصطناعي","إدارة"];for(let i=1;i<=1000;i++){let c=cats[(i-1)%cats.length];services.push({id:i,c, name:`${c} ${i}`,desc:`خدمة تعليمية رقم ${i} للتدريب والمراجعة داخل أكاديمية زاهر.`})}
+function renderServices(list=services){document.getElementById("serviceGrid").innerHTML=list.map(s=>`<div class="service"><b>${s.id}. ${s.name}</b><small>${s.desc}</small><br><button class="secondary" style="margin-top:8px;padding:7px 10px" onclick="useService(${s.id})">فتح</button></div>`).join("")}
+function filterServices(){let q=document.getElementById("serviceSearch").value.trim();renderServices(q?services.filter(s=>(s.name+s.c+s.desc).includes(q)):services)}
+function useService(id){state.points+=1;save();toast(`تم تشغيل الخدمة رقم ${id} ⚡`)}
+async function camera(){try{let s=await navigator.mediaDevices.getUserMedia({video:true,audio:true});document.getElementById("video").srcObject=s;toast("الكاميرا والميكروفون يعملان 📷")}catch(e){toast("اسمح للمتصفح بالكاميرا والميكروفون أولًا")}}
+async function screenShare(){try{let s=await navigator.mediaDevices.getDisplayMedia({video:true});document.getElementById("video").srcObject=s;toast("تم تشغيل مشاركة الشاشة 🖥️")}catch(e){toast("لم تبدأ مشاركة الشاشة")}}
+function stopMedia(){let v=document.getElementById("video");if(v.srcObject)v.srcObject.getTracks().forEach(t=>t.stop());v.srcObject=null;toast("تم الإيقاف")}
+renderLessons();renderLaws();renderServices();startQuiz();update();
+</script>
+</body></html>
